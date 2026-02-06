@@ -1,0 +1,72 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">📚 LMS</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+
+      <!-- LEFT MENU -->
+      <ul class="navbar-nav me-auto" *ngIf="auth.isLoggedIn()">
+
+        <!-- USER -->
+        <li class="nav-item" *ngIf="auth.isUser()">
+          <a class="nav-link" routerLink="/books">Books</a>
+        </li>
+
+        <li class="nav-item" *ngIf="auth.isUser()">
+          <a class="nav-link" routerLink="/dashboard">My Borrows</a>
+        </li>
+
+        <!-- ADMIN -->
+        <li class="nav-item" *ngIf="auth.isAdmin()">
+          <a class="nav-link" routerLink="/admin/booklist">Books List</a>
+        </li>
+
+        <li class="nav-item" *ngIf="auth.isAdmin()">
+          <a class="nav-link" routerLink="/admin/books">Add Book</a>
+        </li>
+
+      </ul>
+
+      <!-- RIGHT MENU -->
+      <ul class="navbar-nav">
+
+        <!-- PROFILE DROPDOWN -->
+        <li class="nav-item dropdown" *ngIf="auth.isLoggedIn()">
+          <a
+            class="nav-link dropdown-toggle"
+            role="button"
+            data-bs-toggle="dropdown"
+          >
+            👤 Profile
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li>
+              <a class="dropdown-item" routerLink="/profile">My Profile</a>
+            </li>
+            <li><hr class="dropdown-divider"></li>
+            <li>
+              <button class="dropdown-item text-danger" (click)="logout()">
+                Logout
+              </button>
+            </li>
+          </ul>
+        </li>
+
+        <!-- LOGIN / REGISTER -->
+        <li *ngIf="!auth.isLoggedIn()">
+          <a class="nav-link" routerLink="/login">Login</a>
+        </li>
+
+        <li *ngIf="!auth.isLoggedIn()">
+          <a class="nav-link" routerLink="/register">Register</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>

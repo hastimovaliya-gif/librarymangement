@@ -1,0 +1,29 @@
+<div class="container mt-4">
+    <h3>Manage Books</h3>
+    <table class="table table-striped mt-3">
+        <thead>
+            <tr>
+                <th>Book ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Available Copies</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let book of books">
+                <td>{{ book.bookId }}</td>
+                <td>{{ book.title }}</td>
+                <td>{{ book.author }}</td>
+                
+          
+                <td>{{ book.availableCopies }}/{{book.totalCopies}}</td>
+                <td>
+                    <button class="btn btn-primary me-2" (click)="editBook(book.bookId)">Edit</button>
+                    <button class="btn btn-sm btn-danger" (click)="deleteBook(book.bookId)" [disabled]="book.availableCopies !== book.totalCopies">Delete</button>
+                    <button class="btn btn-sm btn-success ms-2" (click)="viewbook(book.bookId)">View report</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>    
+</div>

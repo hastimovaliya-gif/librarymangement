@@ -1,0 +1,45 @@
+<div class="container mt-5">
+  <div class="card shadow-sm p-4 mx-auto" style="max-width: 500px; border-radius: 12px;">
+    <h3 class="text-center mb-4">Add New Book</h3>
+
+    <div class="mb-3">
+      <input type="text" placeholder="Title" #title class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <input type="text" placeholder="Author" #author class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <input type="text" placeholder="ISBN" #isbn class="form-control">
+    </div>
+
+    <div class="row">
+      <div class="col mb-3">
+        <input type="number" placeholder="Total Copies" #totalCopies class="form-control">
+      </div>
+      <div class="col mb-3">
+        <input type="number" placeholder="Available Copies" #availableCopies class="form-control">
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Book Cover</label>
+      <input type="file" (change)="onFileChange($event)" class="form-control">
+    </div>
+
+    <button class="btn btn-primary w-100" 
+      (click)="addBook({
+        bookId: null,
+        title: title.value,
+        author: author.value,
+        isbn: isbn.value,
+        isAvailable: true,
+        image: null,
+        totalCopies: +totalCopies.value,
+        availableCopies: +availableCopies.value
+      })">
+      Add Book
+    </button>
+  </div>
+</div>

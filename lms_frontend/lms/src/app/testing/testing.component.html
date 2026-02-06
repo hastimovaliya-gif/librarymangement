@@ -1,0 +1,62 @@
+<div class="container mt-4">
+  <h2 class="mb-4 text-center">Frontend Performance Breakdown</h2>
+
+  <div class="row g-2 align-items-center mb-3">
+    <div class="col-auto">
+      <input
+        type="number"
+        class="form-control"
+        #countInput
+        value="100000"
+        min="1"
+      />
+    </div>
+
+    <div class="col-auto">
+      <button
+        class="btn btn-primary"
+        (click)="loaddata(countInput.valueAsNumber)"
+        [disabled]="loading"
+      >
+        Run Test
+      </button>
+    </div>
+
+    <div class="col-auto" *ngIf="loading">
+      <span class="spinner-border spinner-border-sm text-primary"></span>
+      <span class="ms-2">Testing...</span>
+    </div>
+  </div>
+
+  <div class="table-responsive" *ngIf="results.length">
+    <table class="table table-bordered table-striped table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>#</th>
+          <th>Records</th>
+          <th>Network (ms)</th>
+          <th>JSON.parse (ms)</th>
+          <!-- <th>JS (ms)</th> -->
+          <th>Total Frontend (ms)</th>
+          <th>Backend (ms)</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let r of results; index as i">
+          <td>{{ i + 1 }}</td>
+          <td>{{ r.count }}</td>
+          <td>{{ r.networkMs }}</td>
+          <td>{{ r.jsonParseMs }}</td>
+          <!-- <td>{{ r.jsMs }}</td> -->
+          <td>
+            <span class="fw-bold text-primary">
+              {{ r.frontendTotalMs }}
+            </span>
+          </td>
+          <td>{{ r.backendTimeMs }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

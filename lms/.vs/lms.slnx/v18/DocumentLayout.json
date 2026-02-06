@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\controllers\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\controllers\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\dto\\authenticationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\dto\\authenticationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\testing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\testing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\dto\\borrowrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\dto\\borrowrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\librarycontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\librarycontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\dto\\bookcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\dto\\bookcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\borrowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\borrowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\service\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\iborrowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\iborrowrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\repository\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\repository\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260120102048_f2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260120102048_f2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260120044639_i1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260120044639_i1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260127044432_e2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260127044432_e2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260123090921_f6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260123090921_f6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260123063047_validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260123063047_validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260123060018_f3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260123060018_f3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|c:\\users\\hasti.movaliya\\source\\repos\\lms\\lms\\migrations\\20260129091410_f1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AE40B2-0035-5EB3-B647-8A17B0EF43A6}|lms\\lms.csproj|solutionrelative:lms\\migrations\\20260129091410_f1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\test.cs",
+              "RelativeDocumentMoniker": "lms\\Controllers\\test.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\test.cs",
+              "RelativeToolTip": "lms\\Controllers\\test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:34:53.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\BorrowRecord.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\BorrowRecord.cs",
+              "RelativeToolTip": "lms\\Models\\BorrowRecord.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:04:21.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BorrowRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\BorrowRequestDto.cs",
+              "RelativeDocumentMoniker": "lms\\Dto\\BorrowRequestDto.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\BorrowRequestDto.cs",
+              "RelativeToolTip": "lms\\Dto\\BorrowRequestDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:04:50.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "lms\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\BookController.cs",
+              "RelativeToolTip": "lms\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAASwDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:59:52.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\appsettings.json",
+              "RelativeDocumentMoniker": "lms\\appsettings.json",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\appsettings.json",
+              "RelativeToolTip": "lms\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T10:23:22.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LibraryContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\LibraryContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\LibraryContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\LibraryContextModelSnapshot.cs",
+              "RelativeToolTip": "lms\\Migrations\\LibraryContextModelSnapshot.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAgwMEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:05:44.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\LibraryContext.cs",
+              "RelativeToolTip": "lms\\Models\\LibraryContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:04:47.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "lms\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "lms\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:58:55.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Program.cs",
+              "RelativeDocumentMoniker": "lms\\Program.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Program.cs",
+              "RelativeToolTip": "lms\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:37:23.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\Book.cs",
+              "RelativeToolTip": "lms\\Models\\Book.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAA0wEIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:03:47.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\AuthenticationDto.cs",
+              "RelativeDocumentMoniker": "lms\\Dto\\AuthenticationDto.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\AuthenticationDto.cs",
+              "RelativeToolTip": "lms\\Dto\\AuthenticationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:25:51.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260129091410_f1.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260129091410_f1.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260129091410_f1.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260129091410_f1.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260129091410_f1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:14:10.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "lms\\Controllers\\BorrowController.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "lms\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:00:46.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\AppUser.cs",
+              "RelativeToolTip": "lms\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:23:07.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "testing.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\testing.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\testing.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\testing.cs",
+              "RelativeToolTip": "lms\\Models\\testing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:31:46.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "lms\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "lms\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:48:33.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\AuthService.cs",
+              "RelativeToolTip": "lms\\Service\\AuthService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAApwCYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:07:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\BookCreateDto.cs",
+              "RelativeDocumentMoniker": "lms\\Dto\\BookCreateDto.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Dto\\BookCreateDto.cs",
+              "RelativeToolTip": "lms\\Dto\\BookCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:03:56.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260127044432_e2.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260127044432_e2.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260127044432_e2.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260127044432_e2.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260127044432_e2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T04:44:32.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BorrowService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\BorrowService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\BorrowService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\BorrowService.cs",
+              "RelativeToolTip": "lms\\Service\\BorrowService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwFYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T04:39:15.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "lms\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "lms\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:08:40.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\BookService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\BookService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\BookService.cs",
+              "RelativeToolTip": "lms\\Service\\BookService.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAhwMsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:01:24.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IBookService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\IBookService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IBookService.cs",
+              "RelativeToolTip": "lms\\Service\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T06:25:16.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\BookRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\BookRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:03:00.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\IBookRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IBookRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:09:51.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IAuthService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IAuthService.cs",
+              "RelativeToolTip": "lms\\Service\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:07:13.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BorrowRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\BorrowRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\BorrowRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\BorrowRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\BorrowRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:18:51.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\AuthRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:07:59.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBorrowRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IBorrowRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\IBorrowRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IBorrowRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\IBorrowRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:18:17.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IBorrowService.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IBorrowService.cs",
+              "RelativeDocumentMoniker": "lms\\Service\\IBorrowService.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Service\\IBorrowService.cs",
+              "RelativeToolTip": "lms\\Service\\IBorrowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:19:21.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260123090921_f6.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123090921_f6.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260123090921_f6.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123090921_f6.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260123090921_f6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T09:09:21.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260123063047_validation.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123063047_validation.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260123063047_validation.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123063047_validation.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260123063047_validation.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:30:47.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260123060018_f3.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123060018_f3.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260123060018_f3.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260123060018_f3.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260123060018_f3.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T06:00:18.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "lms\\Repository\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Repository\\IAuthRepository.cs",
+              "RelativeToolTip": "lms\\Repository\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:07:45.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260120102048_f2.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260120102048_f2.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260120102048_f2.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260120102048_f2.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260120102048_f2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:20:48.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "lms\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "lms\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T08:30:28.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "lms\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "lms\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T08:30:31.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260120044639_i1.cs",
+              "DocumentMoniker": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260120044639_i1.cs",
+              "RelativeDocumentMoniker": "lms\\Migrations\\20260120044639_i1.cs",
+              "ToolTip": "C:\\Users\\hasti.movaliya\\source\\repos\\lms\\lms\\Migrations\\20260120044639_i1.cs",
+              "RelativeToolTip": "lms\\Migrations\\20260120044639_i1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:46:39.335Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

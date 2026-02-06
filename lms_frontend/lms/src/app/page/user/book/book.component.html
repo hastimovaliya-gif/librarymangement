@@ -1,0 +1,86 @@
+<div class="container my-5">
+
+  <h1 class="text-center fw-bold mb-4">
+    Available Books
+  </h1>
+
+  <!-- Search -->
+  <div class="row justify-content-center mb-4">
+    <div class="col-md-6">
+      <input
+        type="text"
+        class="form-control form-control-lg"
+        placeholder="Search books by title..."
+        [(ngModel)]="searchText"
+        (ngModelChange)="filterBooks()"
+        [ngbTypeahead]="search">
+    </div>
+  </div>
+
+  <!-- Header Row -->
+  <div class="row fw-semibold border-bottom py-2 text-secondary d-none d-md-flex">
+    <div class="col-md-2">Cover</div>
+    <div class="col-md-4">Book</div>
+    <div class="col-md-2">Author</div>
+    <div class="col-md-2">Status</div>
+    <div class="col-md-2 text-end">Action</div>
+  </div>
+
+  <!-- Book Rows -->
+  <div
+    class="row align-items-center py-3 border-bottom"
+    *ngFor="let book of filteredBooks">
+
+    <!-- Image -->
+    <div class="col-md-2 text-center mb-3 mb-md-0">
+      <img
+        [src]="book.imageUrl ? ('http://localhost:5100' + book.imageUrl) : 'assets/default.jpg'"
+        class="img-fluid"
+        style="max-height: 120px; object-fit: contain;"
+        alt="Book Image">
+    </div>
+
+    <!-- Book Info -->
+    <div class="col-md-4">
+      <h6 class="fw-bold mb-1">
+        {{ book.title }}
+      </h6>
+      <small class="text-muted">
+        ID: {{ book.bookId }}
+      </small>
+    </div>
+
+    <!-- Author -->
+    <div class="col-md-2 text-muted">
+      {{ book.author }}
+    </div>
+
+    <!-- Status -->
+    <div class="col-md-2">
+      <span
+        class="badge rounded-pill"
+        [ngClass]="!books_set.has(book.bookId!) ? 'bg-success' : 'bg-secondary'">
+        {{ !books_set.has(book.bookId!) ? 'Available' : 'Borrowed' }}
+      </span>
+    </div>
+
+    <!-- Action -->
+    <div class="col-md-2 text-md-end mt-2 mt-md-0">
+      <button
+        class="btn btn-outline-primary btn-sm"
+        *ngIf="book.isAvailable"
+        (click)="borrowBook(book)"
+        [disabled]="books_set.has(book.bookId!)">
+        Borrow
+      </button>
+    </div>
+  </div>
+
+  <!-- Empty -->
+  <div
+    class="alert alert-light text-center mt-4"
+    *ngIf="filteredBooks.length === 0">
+    No books found.
+  </div>
+
+</div>

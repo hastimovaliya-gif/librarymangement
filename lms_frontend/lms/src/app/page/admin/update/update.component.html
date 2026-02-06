@@ -1,0 +1,76 @@
+<div class="container my-5" *ngIf="book">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+
+      <div class="card shadow">
+        <div class="card-body p-4">
+
+          <h3 class="text-center mb-4 fw-bold text-primary">
+            Update Book
+          </h3>
+
+          <!-- Title -->
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Title</label>
+            <input
+              type="text"
+              class="form-control"
+              [(ngModel)]="book.title"
+              placeholder="Enter book title">
+          </div>
+
+          <!-- Author -->
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Author</label>
+            <input
+              type="text"
+              class="form-control"
+              [(ngModel)]="book.author"
+              placeholder="Enter author name">
+          </div>
+
+          <!-- Copies -->
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label fw-semibold">Available Copies</label>
+              <input
+                type="number"
+                class="form-control"
+                [(ngModel)]="book.availableCopies"
+                placeholder="Available">
+            </div>
+
+            <div class="col-md-6 mb-3">
+              <label class="form-label fw-semibold">Total Copies</label>
+              <input
+                type="number"
+                class="form-control"
+                [(ngModel)]="book.totalCopies"
+                placeholder="Total">
+            </div>
+          </div>
+
+          <!-- Image Upload -->
+          <div class="mb-4">
+            <label class="form-label fw-semibold">Book Image</label>
+            <input
+              type="file"
+              class="form-control"
+              (change)="onFileSelected($event)">
+          </div>
+
+          <!-- Update Button -->
+          <div class="d-grid">
+            <button
+              class="btn btn-success btn-lg"
+              (click)="updateBook()">
+              Update Book
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

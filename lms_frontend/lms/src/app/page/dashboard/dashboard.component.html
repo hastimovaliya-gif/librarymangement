@@ -1,0 +1,60 @@
+<div class="container my-5">
+
+  <h2 class="text-center mb-4 fw-bold text-primary">
+    My Borrowed Books
+  </h2>
+
+  <!-- Table Card -->
+  <div class="card shadow">
+
+    <div class="card-body p-0">
+
+      <div class="table-responsive">
+        <table class="table table-hover table-striped align-middle mb-0">
+
+          <thead class="table-dark text-center">
+            <tr>
+              <th>Book</th>
+              <th>Borrow ID</th>
+              <th>Borrow Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody class="text-center">
+            <tr *ngFor="let b of borrows">
+              <td class="fw-semibold">
+                {{ b.bookTitle }}
+                <div class="text-muted small">
+                  ID: {{ b.bookId }}
+                </div>
+              </td>
+
+              <td>{{ b.borrowRecordId }}</td>
+
+              <td>{{ b.borrowDate | date:'mediumDate' }}</td>
+
+              <td>
+                <button
+                  class="btn btn-warning btn-sm"
+                  (click)="returnBook(b.borrowRecordId)">
+                  Return
+                </button>
+              </td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Empty State -->
+  <div
+    class="alert alert-info text-center mt-4"
+    *ngIf="borrows.length === 0">
+    No borrowed books found.
+  </div>
+
+</div>

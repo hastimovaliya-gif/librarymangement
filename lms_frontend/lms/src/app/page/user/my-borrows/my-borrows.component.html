@@ -1,0 +1,61 @@
+
+
+<form [formGroup]="borrowForm" (ngSubmit)="borrowBook()" class="container p-3">
+   <h3 class="mb-4 text-center mt-3">Borrow Book</h3>
+  <div class="mb-3">
+    <input
+      type="number"
+      class="form-control"
+      placeholder="Enter book Id"
+      formControlName="bookId" />
+  </div>
+
+  <!-- <div class="mb-3">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Enter Borrower Name"
+      formControlName="borrowerName" />
+  </div> -->
+
+  <!-- <div class="mb-3">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Enter Book Title"
+      formControlName="BookTitle" />
+  </div> -->
+
+  <div class="mb-3">
+    <input
+      type="email"
+      class="form-control"
+      placeholder="Enter Borrower Email"
+      formControlName="borrowerEmail" />
+  </div>
+
+  <!-- <div class="mb-3">
+    <input
+      type="tel"
+      class="form-control"
+      placeholder="Enter Phone Number"
+      formControlName="phone" />
+  </div> -->
+
+  <button
+    type="submit"
+    class="btn btn-primary w-100"
+    [disabled]="borrowForm.invalid">
+    Borrow Book
+  </button>
+</form>
+
+<div class="mt-3">
+        <div class="alert alert-success" *ngIf="message">
+          {{ message }}
+        </div>
+
+        <div class="alert alert-danger" *ngIf="error">
+          {{ error }}
+        </div>
+</div>
